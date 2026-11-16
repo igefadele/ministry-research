@@ -1,24 +1,24 @@
 cff-version: 1.2.0
 message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
-title: "Replication Package: Algorithmic Synthesis Versus Spirit-Led Exegesis: Artificial Intelligence, Pneumatic Hermeneutics, and Pastoral Authority in Contemporary Pentecostal Ministry"
+title: "Replication Package: Paper 1: African Musician Economic Flight"
 type: dataset
 authors:
   - family-names: "Fadele"
     given-names: "Ige"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Independent"
-repository-code: "https://github.com/igefadele/ministry/tree/main/papers/paper4"
+repository-code: "https://github.com/igefadele/ministry/tree/main/papers/paper1-african-musician-economic-flight"
 url: "https://github.com/igefadele/ministry"
 license: "MIT"
 keywords:
   - "replication package"
   - "open science"
   - "ministry"
-  - "paper4"
+  - "paper1-african-musician-economic-flight"
 
 preferred-citation:
   type: article
-  title: "Algorithmic Synthesis Versus Spirit-Led Exegesis: Artificial Intelligence, Pneumatic Hermeneutics, and Pastoral Authority in Contemporary Pentecostal Ministry — Pneumatological Hermeneutics, Pastoral Labor, and the Limits of Artificial Intelligence in Christian Homiletics"
+  title: "Paper 1: African Musician Economic Flight — The Political Economy of Church Instrumentalists in Lagos Megachurches: Labor Precarity, Transit Inflation, and the Covenant Ecosystem Model"
   authors:
     - family-names: "Fadele"
       given-names: "Ige"
