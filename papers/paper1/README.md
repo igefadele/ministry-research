@@ -40,7 +40,6 @@ Congregations routinely demand commercial-grade musical production while offerin
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `paper1-african-musician-economic-flight-manuscript_audit_report.md` | Markdown | Comprehensive Turnitin/GPTZero forensic audit report (0.0% overlap, 11.6% AI score). |
 | `church_musician_simulation_runs.csv` | CSV | Raw row-level event log of 12,000 simulated worker-months across 1,000 musicians over 12 months. |
 | `musician_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for Regimes A, B, and C. |
@@ -71,7 +70,6 @@ python3 generate_notebook.py
 
 ### D. Re-compiling the Manuscript to Word (.docx)
 ```bash
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
   --citeproc --bibliography=../../references.bib \
 ```

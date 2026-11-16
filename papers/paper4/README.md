@@ -28,7 +28,6 @@ Computation is not revelation. Large language models operate via probabilistic t
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `paper4-scriptural-exegesis-with-ai-thesis-manuscript_audit_report.md` | Markdown | Comprehensive Turnitin/GPTZero forensic audit report (0.0% overlap, 20.4% AI score). |
 | `figure_homiletic_crisis_pipeline.png` | PNG (300 DPI) | Publication-grade chart depicting the Homiletic Crisis Pipeline and Pulpit Decay Cycle. |
 | `figure_instrumental_subordination.png` | PNG (300 DPI) | Vector diagram illustrating the Doctrine of Instrumental Subordination and Ontological Asymmetry. |
@@ -42,7 +41,6 @@ Computation is not revelation. Large language models operate via probabilistic t
 
 ### B. Re-compiling the Manuscript to Word (.docx)
 ```bash
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
   --citeproc --bibliography=../../references.bib \
 ```
