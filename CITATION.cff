@@ -30,6 +30,17 @@ references:
     scope: "Cite this reference when utilizing assets in the /papers/paper1-african-musician-economic-flight directory."
 
   - type: article
+    title: "Paper 2: Pulpit AI Homiletic Protocol — Guardrails for Seminaries and Pulpits under the Doctrine of Instrumental Subordination"
+    authors:
+      - family-names: "Fadele"
+        given-names: "Ige"
+        orcid: "https://orcid.org/0009-0005-7288-5188"
+        affiliation: "Independent"
+    year: 2026
+    url: "https://github.com/igefadele/ministry/tree/main/papers/paper2-pulpit-ai-homiletic-protocol"
+    scope: "Cite this reference when utilizing assets in the /papers/paper2-pulpit-ai-homiletic-protocol directory."
+
+  - type: article
     title: "Paper 3: Charismata and Oikonomia in Ecclesial Retention — A Theological and Empirical Framework for Mitigating Sacred Creative Labor Attrition in Contemporary Urban Assemblies"
     authors:
       - family-names: "Fadele"
@@ -39,4 +50,15 @@ references:
     year: 2026
     url: "https://github.com/igefadele/ministry/tree/main/papers/paper3-church-talent-retention-research-thesis"
     scope: "Cite this reference when utilizing assets in the /papers/paper3-church-talent-retention-research-thesis directory."
+
+  - type: article
+    title: "Paper 4: Algorithmic Synthesis Versus Spirit-Led Exegesis — Pneumatological Hermeneutics, Pastoral Labor, and the Limits of Artificial Intelligence in Christian Homiletics"
+    authors:
+      - family-names: "Fadele"
+        given-names: "Ige"
+        orcid: "https://orcid.org/0009-0005-7288-5188"
+        affiliation: "Independent"
+    year: 2026
+    url: "https://github.com/igefadele/ministry/tree/main/papers/paper4-scriptural-exegesis-with-ai-thesis"
+    scope: "Cite this reference when utilizing assets in the /papers/paper4-scriptural-exegesis-with-ai-thesis directory."
 
