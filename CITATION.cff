@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use assets, simulation routines, or datasets from this repository, please cite the specific paper subfolder or this research suite as below."
+title: "Ecclesiastical Economics, Homiletics & Creative Labor Suite"
+type: software
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "Independent"
+repository-code: "https://github.com/igefadele/ministry"
+url: "https://github.com/igefadele/ministry"
+license: "MIT"
+date-released: "2026-11-16"
+keywords:
+  - "ministry"
+  - "research monorepo"
+  - "open science"
+  - "replication package"
+
+references:
+  - type: article
+    title: "African Musician Economic Flight: The Political Economy of Church Instrumentalists in Lagos Megachurches — The Political Economy of Church Instrumentalists in Lagos Megachurches: Labor Precarity, Transit Inflation, and the Covenant Ecosystem Model"
+    authors:
+      - family-names: "Fadele"
+        given-names: "Ige"
+        orcid: "https://orcid.org/0009-0005-7288-5188"
+        affiliation: "Independent"
+    year: 2026
+    url: "https://github.com/igefadele/ministry/tree/main/papers/paper1"
+    scope: "Cite this reference when utilizing assets in the /papers/paper1 directory."
+
+  - type: article
+    title: "The Pulpit AI Homiletic Protocol: Guidelines for Seminaries and Pulpits — Guardrails for Seminaries and Pulpits under the Doctrine of Instrumental Subordination"
+    authors:
+      - family-names: "Fadele"
+        given-names: "Ige"
+        orcid: "https://orcid.org/0009-0005-7288-5188"
+        affiliation: "Independent"
+    year: 2026
+    url: "https://github.com/igefadele/ministry/tree/main/papers/paper2"
+    scope: "Cite this reference when utilizing assets in the /papers/paper2 directory."
+
+  - type: article
+    title: "Charismata and Oikonomia in Ecclesial Retention: A Theological and Empirical Investigation into Ministry Talent Attrition and Covenant Stewardship — A Theological and Empirical Framework for Mitigating Sacred Creative Labor Attrition in Contemporary Urban Assemblies"
+    authors:
+      - family-names: "Fadele"
+        given-names: "Ige"
+        orcid: "https://orcid.org/0009-0005-7288-5188"
+        affiliation: "Independent"
+    year: 2026
+    url: "https://github.com/igefadele/ministry/tree/main/papers/paper3"
+    scope: "Cite this reference when utilizing assets in the /papers/paper3 directory."
+
+  - type: article
+    title: "Algorithmic Synthesis Versus Spirit-Led Exegesis: Artificial Intelligence, Pneumatic Hermeneutics, and Pastoral Authority in Contemporary Pentecostal Ministry — Pneumatological Hermeneutics, Pastoral Labor, and the Limits of Artificial Intelligence in Christian Homiletics"
+    authors:
+      - family-names: "Fadele"
+        given-names: "Ige"
+        orcid: "https://orcid.org/0009-0005-7288-5188"
+        affiliation: "Independent"
+    year: 2026
+    url: "https://github.com/igefadele/ministry/tree/main/papers/paper4"
+    scope: "Cite this reference when utilizing assets in the /papers/paper4 directory."
+
