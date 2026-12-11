@@ -32,10 +32,10 @@ Refuting the conventional pastoral assumption that artisan flight stems purely f
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `paper3-church-talent-retention-research-thesis-manuscript_audit_report.md` | Markdown | Comprehensive Turnitin/GPTZero forensic audit report (0.0% overlap, 16.0% AI score). |
-| `figure_covenant_foundation.png` | PNG (300 DPI) | Trinitarian Pneumatological Foundation of Ecclesial Gifts. |
-| `figure_covenant_organicism_model.png` | PNG (300 DPI) | Covenant Organicism Conceptual Framework vs Extractive Clerical Pathology Pipeline. |
-| `figure_covenant_ecosystem_tiers.png` | PNG (300 DPI) | Three Architectural Tiers of Ecclesial Retention (Theological, Compensatory, Succession). |
-| `update_thesis1.py` | Python 3 | Manuscript update and figure injection script. |
+| `figures/figure_covenant_foundation.png` | PNG (300 DPI) | Trinitarian Pneumatological Foundation of Ecclesial Gifts. |
+| `figures/figure_covenant_organicism_model.png` | PNG (300 DPI) | Covenant Organicism Conceptual Framework vs Extractive Clerical Pathology Pipeline. |
+| `figures/figure_covenant_ecosystem_tiers.png` | PNG (300 DPI) | Three Architectural Tiers of Ecclesial Retention (Theological, Compensatory, Succession). |
+| `scripts/update_thesis1.py` | Python 3 | Manuscript update and figure injection script. |
 
 ---
 

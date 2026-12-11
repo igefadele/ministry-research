@@ -117,7 +117,7 @@ def run_simulation(seed=42):
             regime_a_exit_months.append(12)
 
     # Export runs CSV
-    csv_runs_path = os.path.join(script_dir, "church_musician_simulation_runs.csv")
+    csv_runs_path = os.path.join(os.path.dirname(script_dir), "data", "church_musician_simulation_runs.csv")
     with open(csv_runs_path, "w", newline="") as f:
         fieldnames = [
             "worker_id", "month", "regime_a_net_cash_flow", "regime_a_cumulative_balance",
@@ -138,7 +138,7 @@ def run_simulation(seed=42):
     insolvency_rate_a = (regime_a_insolvencies / N_WORKERS) * 100.0
     mean_exit_month_a = sum(regime_a_exit_months) / len(regime_a_exit_months)
     
-    csv_summary_path = os.path.join(script_dir, "musician_summary_metrics.csv")
+    csv_summary_path = os.path.join(os.path.dirname(script_dir), "data", "musician_summary_metrics.csv")
     with open(csv_summary_path, "w", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(["metric", "regime_a_pure_church", "regime_b_hybrid", "regime_c_commercial_afrobeats"])
@@ -157,7 +157,7 @@ def run_simulation(seed=42):
     print(f"    - Regime C Mean 12-Mo Balance: NGN {mean_cum_c:,.2f}")
 
     # Generate Figure using matplotlib if available, otherwise write SVG & convert
-    plot_path = os.path.join(script_dir, "musician_cash_flow_distributions.png")
+    plot_path = os.path.join(os.path.dirname(script_dir), "figures", "musician_cash_flow_distributions.png")
     try:
         import matplotlib.pyplot as plt
         import numpy as np

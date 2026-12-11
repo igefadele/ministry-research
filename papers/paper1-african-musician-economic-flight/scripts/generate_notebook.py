@@ -56,7 +56,7 @@ def create_notebook():
             "metadata": {},
             "outputs": [],
             "source": [
-                "runs_path = 'church_musician_simulation_runs.csv'\n",
+                "runs_path = '../data/church_musician_simulation_runs.csv'\n",
                 "with open(runs_path, 'r') as f:\n",
                 "    reader = csv.DictReader(f)\n",
                 "    rows = list(reader)\n",
@@ -81,7 +81,7 @@ def create_notebook():
             "metadata": {},
             "outputs": [],
             "source": [
-                "summary_path = 'musician_summary_metrics.csv'\n",
+                "summary_path = '../data/musician_summary_metrics.csv'\n",
                 "with open(summary_path, 'r') as f:\n",
                 "    reader = csv.reader(f)\n",
                 "    for row in reader:\n",

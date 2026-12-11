@@ -31,27 +31,27 @@ PUBLICATIONS/MINISTRY/
 │   ├── paper1-african-musician-economic-flight/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper2-pulpit-ai-homiletic-protocol/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper3-church-talent-retention-research-thesis/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper4-scriptural-exegesis-with-ai-thesis/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 ├── .gitignore
 ├── CITATION.cff                       # Collective research suite citation
 └── README.md                          # Executive dashboard and paper index

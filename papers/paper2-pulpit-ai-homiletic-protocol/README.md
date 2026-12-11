@@ -26,7 +26,7 @@ Drawing upon the **Doctrine of Instrumental Subordination** (rooted in 1 Corinth
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `paper2-pulpit-ai-homiletic-protocol-manuscript_audit_report.md` | Markdown | Turnitin/GPTZero forensic audit report (0.0% overlap, 10.9% AI score, 0 structural tells). |
-| `figure_pulpit_ai_vetting_flowchart.png` | PNG (300 DPI) | Publication-grade vector diagram illustrating the 5-phase Homiletic AI Vetting Decision Framework. |
+| `figures/figure_pulpit_ai_vetting_flowchart.png` | PNG (300 DPI) | Publication-grade vector diagram illustrating the 5-phase Homiletic AI Vetting Decision Framework. |
 
 ---
 

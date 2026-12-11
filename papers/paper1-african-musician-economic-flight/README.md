@@ -41,13 +41,13 @@ Congregations routinely demand commercial-grade musical production while offerin
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `paper1-african-musician-economic-flight-manuscript_audit_report.md` | Markdown | Comprehensive Turnitin/GPTZero forensic audit report (0.0% overlap, 11.6% AI score). |
-| `church_musician_simulation_runs.csv` | CSV | Raw row-level event log of 12,000 simulated worker-months across 1,000 musicians over 12 months. |
-| `musician_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for Regimes A, B, and C. |
-| `simulate_musician_cash_flows.py` | Python 3 | Executable microeconomic simulation script calculating cash flows, deficits, and insolvency probabilities. |
-| `musician_cash_flow_distributions.png` | PNG (300 DPI) | 4-panel publication-grade empirical plot (trajectories, distributions, attrition hazard curve, monthly components). |
-| `figure_covenant_foundation.png` | PNG (300 DPI) | Trinitarian Pneumatological Foundation of Ecclesial Gifts diagram. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
-| `musician_economic_precarity_simulation.ipynb` | Jupyter Notebook | Interactive replication notebook for loading simulation runs, testing sensitivities, and plotting. |
+| `data/church_musician_simulation_runs.csv` | CSV | Raw row-level event log of 12,000 simulated worker-months across 1,000 musicians over 12 months. |
+| `data/musician_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for Regimes A, B, and C. |
+| `scripts/simulate_musician_cash_flows.py` | Python 3 | Executable microeconomic simulation script calculating cash flows, deficits, and insolvency probabilities. |
+| `figures/musician_cash_flow_distributions.png` | PNG (300 DPI) | 4-panel publication-grade empirical plot (trajectories, distributions, attrition hazard curve, monthly components). |
+| `figures/figure_covenant_foundation.png` | PNG (300 DPI) | Trinitarian Pneumatological Foundation of Ecclesial Gifts diagram. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `scripts/musician_economic_precarity_simulation.ipynb` | Jupyter Notebook | Interactive replication notebook for loading simulation runs, testing sensitivities, and plotting. |
 
 ---
 
@@ -60,12 +60,12 @@ Congregations routinely demand commercial-grade musical production while offerin
 ### B. Re-running the Microeconomic Simulation
 Execute the simulation script to regenerate summary metrics and the 4-panel empirical figure:
 ```bash
-python3 simulate_musician_cash_flows.py
+python3 scripts/simulate_musician_cash_flows.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python3 generate_notebook.py
+python3 scripts/generate_notebook.py
 ```
 
 ### D. Re-compiling the Manuscript to Word (.docx)
