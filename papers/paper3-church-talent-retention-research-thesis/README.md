@@ -3,7 +3,7 @@
 ## A Theological and Empirical Framework for Mitigating Sacred Creative Labor Attrition in Contemporary Urban Assemblies
 
 **Author:** Ige Amos Fadele  
-**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
+**ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 **Academic Series:** Ministry & Practical Theology Research Package (MIN-TH1)  
 **Focus Domain:** Archival Practical Theology Monograph, Pauline Hermeneutics, Ecclesial Labor  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.  
