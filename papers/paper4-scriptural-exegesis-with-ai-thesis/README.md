@@ -34,4 +34,8 @@ Computation is not revelation. Large language models operate via probabilistic t
 
 ---
 
+## 3. Step-by-Step Reproduction Guide
+
+---
+
 [← Back to Research Suite Overview](../../README.md)
