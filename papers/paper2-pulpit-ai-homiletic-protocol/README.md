@@ -3,7 +3,7 @@
 ## Guardrails for Seminaries and Pulpits under the Doctrine of Instrumental Subordination
 
 **Author:** Ige Amos Fadele  
-**ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Academic Series:** Ministry & Practical Theology Research Package (MIN-ART4)  
 **Focus Domain:** Homiletics, Ecclesial Governance, AI Ethics & Pneumatology  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.  
