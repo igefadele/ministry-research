@@ -38,4 +38,8 @@ Refuting the conventional pastoral assumption that artisan flight stems purely f
 
 ---
 
+## 3. Step-by-Step Reproduction Guide
+
+---
+
 [← Back to Research Suite Overview](../../README.md)
