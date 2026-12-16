@@ -40,7 +40,6 @@ Congregations routinely demand commercial-grade musical production while offerin
 | File Name | Format | Description |
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-| `paper1-african-musician-economic-flight-manuscript_audit_report.md` | Markdown | Comprehensive Turnitin/GPTZero forensic audit report (0.0% overlap, 11.6% AI score). |
 | `data/church_musician_simulation_runs.csv` | CSV | Raw row-level event log of 12,000 simulated worker-months across 1,000 musicians over 12 months. |
 | `data/musician_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for Regimes A, B, and C. |
 | `scripts/simulate_musician_cash_flows.py` | Python 3 | Executable microeconomic simulation script calculating cash flows, deficits, and insolvency probabilities. |
@@ -55,7 +54,6 @@ Congregations routinely demand commercial-grade musical production while offerin
 
 ### A. Environment Requirements
 - Python 3.9+ with `numpy`, `pandas`, `matplotlib`, and `PIL` (Pillow).
-- Pandoc 3.0+ with `--citeproc` for document compilation.
 
 ### B. Re-running the Microeconomic Simulation
 Execute the simulation script to regenerate summary metrics and the 4-panel empirical figure:
@@ -66,12 +64,6 @@ python3 scripts/simulate_musician_cash_flows.py
 ### C. Re-generating the Interactive Notebook
 ```bash
 python3 scripts/generate_notebook.py
-```
-
-### D. Re-compiling the Manuscript to Word (.docx)
-```bash
-| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
-  --citeproc --bibliography=../../references.bib \
 ```
 
 ---
