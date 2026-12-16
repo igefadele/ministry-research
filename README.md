@@ -1,6 +1,6 @@
 # Ecclesiastical Economics, Homiletics & Creative Labor Suite
 
-This repository houses the public replication packages, empirical datasets, and simulation code for submission-ready papers in the **MINISTRY** research series.
+This repository houses the public replication packages, empirical datasets, and simulation code for papers in the **MINISTRY** research series.
 
 > **Project Scope:** Theology, Pastoral Economics & Applied AI in Homiletics  
 > **Lead Researcher:** Ige Fadele (Independent)  
@@ -8,14 +8,14 @@ This repository houses the public replication packages, empirical datasets, and 
 
 ---
 
-## Submission-Ready Papers in this Research Suite
+## Papers in this Research Suite
 
-| Paper / Topic Slug | Paper Title | Status | Replication Package | DOI / Zenodo |
-|---|---|:---:|:---:|:---:|
-| **`paper1-african-musician-economic-flight`** | *Paper 1: African Musician Economic Flight — The Political Economy of Church Instrumentalists in Lagos Megachurches: Labor Precarity, Transit Inflation, and the Covenant Ecosystem Model* | Submission-Ready | [`./papers/paper1-african-musician-economic-flight`](./papers/paper1-african-musician-economic-flight) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper2-pulpit-ai-homiletic-protocol`** | *Paper 2: Pulpit AI Homiletic Protocol — Guardrails for Seminaries and Pulpits under the Doctrine of Instrumental Subordination* | Submission-Ready | [`./papers/paper2-pulpit-ai-homiletic-protocol`](./papers/paper2-pulpit-ai-homiletic-protocol) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper3-church-talent-retention-research-thesis`** | *Paper 3: Charismata and Oikonomia in Ecclesial Retention — A Theological and Empirical Framework for Mitigating Sacred Creative Labor Attrition in Contemporary Urban Assemblies* | Submission-Ready | [`./papers/paper3-church-talent-retention-research-thesis`](./papers/paper3-church-talent-retention-research-thesis) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper4-scriptural-exegesis-with-ai-thesis`** | *Paper 4: Algorithmic Synthesis Versus Spirit-Led Exegesis — Pneumatological Hermeneutics, Pastoral Labor, and the Limits of Artificial Intelligence in Christian Homiletics* | Submission-Ready | [`./papers/paper4-scriptural-exegesis-with-ai-thesis`](./papers/paper4-scriptural-exegesis-with-ai-thesis) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| Paper / Topic Slug | Paper Title | Replication Package | DOI / Zenodo |
+|---|---|:---:|:---:|
+| **`paper1-african-musician-economic-flight`** | *Paper 1: African Musician Economic Flight: The Political Economy of Church Instrumentalists in Lagos Megachurches: Labor Precarity, Transit Inflation, and the Covenant Ecosystem Model* | [`./papers/paper1-african-musician-economic-flight`](./papers/paper1-african-musician-economic-flight) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper2-pulpit-ai-homiletic-protocol`** | *Paper 2: Pulpit AI Homiletic Protocol: Guardrails for Seminaries and Pulpits under the Doctrine of Instrumental Subordination* | [`./papers/paper2-pulpit-ai-homiletic-protocol`](./papers/paper2-pulpit-ai-homiletic-protocol) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper3-church-talent-retention-research-thesis`** | *Paper 3: Charismata and Oikonomia in Ecclesial Retention: A Theological and Empirical Framework for Mitigating Sacred Creative Labor Attrition in Contemporary Urban Assemblies* | [`./papers/paper3-church-talent-retention-research-thesis`](./papers/paper3-church-talent-retention-research-thesis) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper4-scriptural-exegesis-with-ai-thesis`** | *Paper 4: Algorithmic Synthesis Versus Spirit-Led Exegesis: Pneumatological Hermeneutics, Pastoral Labor, and the Limits of Artificial Intelligence in Christian Homiletics* | [`./papers/paper4-scriptural-exegesis-with-ai-thesis`](./papers/paper4-scriptural-exegesis-with-ai-thesis) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 
 ---
 
@@ -24,7 +24,7 @@ This repository houses the public replication packages, empirical datasets, and 
 This repository operates as a **modular research monorepo**. Each publication-ready paper is housed in a self-contained subfolder under `papers/` named after its specific topic:
 
 ```
-ministry/
+ministry-research/
 ├── .github/workflows/
 │   └── zenodo-subfolder-publish.yml   # Scoped GitHub Action for automated per-paper Zenodo deposits
 ├── papers/
@@ -69,8 +69,8 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/igefadele/ministry.git
-   cd ministry
+   git clone https://github.com/igefadele/ministry-research.git
+   cd ministry-research
    ```
 2. **Navigate to the Target Paper Package:**
    ```bash
@@ -88,7 +88,7 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
   title={Ecclesiastical Economics, Homiletics & Creative Labor Suite},
   author={Ige Fadele},
   year={2026},
-  howpublished={\url{https://github.com/igefadele/ministry}}
+  howpublished={\url{https://github.com/igefadele/ministry-research}}
 }
 ```
 

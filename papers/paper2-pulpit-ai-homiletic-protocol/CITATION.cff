@@ -7,8 +7,8 @@ authors:
     given-names: "Ige"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "Independent"
-repository-code: "https://github.com/igefadele/ministry/tree/main/papers/paper2-pulpit-ai-homiletic-protocol"
-url: "https://github.com/igefadele/ministry"
+repository-code: "https://github.com/igefadele/ministry-research/tree/main/papers/paper2-pulpit-ai-homiletic-protocol"
+url: "https://github.com/igefadele/ministry-research"
 license: "MIT"
 keywords:
   - "replication package"
