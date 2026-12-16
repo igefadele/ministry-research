@@ -3,6 +3,7 @@
 ## A Theological and Empirical Framework for Mitigating Sacred Creative Labor Attrition in Contemporary Urban Assemblies
 
 **Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Academic Series:** Ministry & Practical Theology Research Package (MIN-TH1)  
 **Focus Domain:** Archival Practical Theology Monograph, Pauline Hermeneutics, Ecclesial Labor  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.  
@@ -34,10 +35,6 @@ Refuting the conventional pastoral assumption that artisan flight stems purely f
 | `figures/figure_covenant_foundation.png` | PNG (300 DPI) | Trinitarian Pneumatological Foundation of Ecclesial Gifts. |
 | `figures/figure_covenant_organicism_model.png` | PNG (300 DPI) | Covenant Organicism Conceptual Framework vs Extractive Clerical Pathology Pipeline. |
 | `figures/figure_covenant_ecosystem_tiers.png` | PNG (300 DPI) | Three Architectural Tiers of Ecclesial Retention (Theological, Compensatory, Succession). |
-
----
-
-## 3. Step-by-Step Reproduction Guide
 
 ---
 

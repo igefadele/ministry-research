@@ -3,6 +3,7 @@
 ## Guardrails for Seminaries and Pulpits under the Doctrine of Instrumental Subordination
 
 **Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Academic Series:** Ministry & Practical Theology Research Package (MIN-ART4)  
 **Focus Domain:** Homiletics, Ecclesial Governance, AI Ethics & Pneumatology  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.  
@@ -26,10 +27,6 @@ Drawing upon the **Doctrine of Instrumental Subordination** (rooted in 1 Corinth
 | :--- | :---: | :--- |
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `figures/figure_pulpit_ai_vetting_flowchart.png` | PNG (300 DPI) | Publication-grade vector diagram illustrating the 5-phase Homiletic AI Vetting Decision Framework. |
-
----
-
-## 3. Step-by-Step Reproduction Guide
 
 ---
 

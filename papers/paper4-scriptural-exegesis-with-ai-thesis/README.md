@@ -3,6 +3,7 @@
 ## Pneumatological Hermeneutics, Pastoral Labor, and the Limits of Artificial Intelligence in Christian Homiletics
 
 **Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Academic Series:** Ministry & Practical Theology Research Package (MIN-TH2)  
 **Focus Domain:** Archival Pneumatology & AI Epistemology Monograph, Homiletics, Hermeneutics  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.  
@@ -30,10 +31,6 @@ Computation is not revelation. Large language models operate via probabilistic t
 | `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `figures/figure_homiletic_crisis_pipeline.png` | PNG (300 DPI) | Publication-grade chart depicting the Homiletic Crisis Pipeline and Pulpit Decay Cycle. |
 | `figures/figure_instrumental_subordination.png` | PNG (300 DPI) | Vector diagram illustrating the Doctrine of Instrumental Subordination and Ontological Asymmetry. |
-
----
-
-## 3. Step-by-Step Reproduction Guide
 
 ---
 
