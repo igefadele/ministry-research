@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
-title: "Replication Package: Paper 2: Pulpit AI Homiletic Protocol"
+title: "Replication Package: The Pulpit AI Homiletic Protocol: Guidelines for Seminaries and Pulpits"
 type: dataset
 authors:
   - family-names: "Fadele"
     given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0008-1730-2124"
-    affiliation: "Independent"
+    affiliation: "Savadub Institute / Independent"
 repository-code: "https://github.com/igefadele/ministry-research/tree/main/papers/paper2-pulpit-ai-homiletic-protocol"
 url: "https://github.com/igefadele/ministry-research"
 license: "MIT"
@@ -14,14 +14,14 @@ keywords:
   - "replication package"
   - "open science"
   - "ministry"
-  - "paper2-pulpit-ai-homiletic-protocol"
+  - "pulpit-ai-homiletic-protocol"
 
 preferred-citation:
   type: article
-  title: "Paper 2: Pulpit AI Homiletic Protocol — Guardrails for Seminaries and Pulpits under the Doctrine of Instrumental Subordination"
+  title: "The Pulpit AI Homiletic Protocol: Guidelines for Seminaries and Pulpits"
   authors:
     - family-names: "Fadele"
       given-names: "Ige Amos"
       orcid: "https://orcid.org/0009-0008-1730-2124"
-      affiliation: "Independent"
+      affiliation: "Savadub Institute / Independent"
   year: 2026

@@ -1,4 +1,4 @@
-# The Ethics of Persuasion and Commission-Driven Promotion in Faith-Based and Non-Profit Ecosystems
+# The Ethics of Persuasion and Commission-Driven Promotion in Faith-Based and Non-Profit Ecosystems: A Theological and Moral Inquiry
 
 ## A Theological and Moral Inquiry
 

@@ -1,4 +1,4 @@
-# Paper 4: Algorithmic Synthesis Versus Spirit-Led Exegesis
+# Algorithmic Synthesis Versus Spirit-Led Exegesis: Artificial Intelligence, Pneumatic Hermeneutics, and Pastoral Authority in Contemporary Pentecostal Ministry
 
 ## Pneumatological Hermeneutics, Pastoral Labor, and the Limits of Artificial Intelligence in Christian Homiletics
 

@@ -1,9 +1,10 @@
-# Ecclesiastical Economics, Homiletics & Creative Labor Suite
+# Faith, Work, and Ethics
 
-This repository houses the public replication packages, empirical datasets, and simulation code for papers in the **MINISTRY** research series.
+This repository houses the public replication packages, empirical datasets, and simulation code for published and submitted papers in this research theme.
 
-> **Project Scope:** Theology, Pastoral Economics & Applied AI in Homiletics  
-> **Lead Researcher:** Ige Amos Fadele (Independent)  
+> **Theme Scope:** Ecclesiological Stewardship, Homiletic Ethics, and Faith-Work Enterprise Governance.
+
+> **Lead Researcher:** Ige Amos Fadele  
 > **ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 
 ---
@@ -12,10 +13,14 @@ This repository houses the public replication packages, empirical datasets, and 
 
 | Paper / Topic Slug | Paper Title | Replication Package | DOI / Zenodo |
 |---|---|:---:|:---:|
-| **`paper1-african-musician-economic-flight`** | *Paper 1: African Musician Economic Flight: The Political Economy of Church Instrumentalists in Lagos Megachurches: Labor Precarity, Transit Inflation, and the Covenant Ecosystem Model* | [`./papers/paper1-african-musician-economic-flight`](./papers/paper1-african-musician-economic-flight) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper2-pulpit-ai-homiletic-protocol`** | *Paper 2: Pulpit AI Homiletic Protocol: Guardrails for Seminaries and Pulpits under the Doctrine of Instrumental Subordination* | [`./papers/paper2-pulpit-ai-homiletic-protocol`](./papers/paper2-pulpit-ai-homiletic-protocol) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper3-church-talent-retention-research-thesis`** | *Paper 3: Charismata and Oikonomia in Ecclesial Retention: A Theological and Empirical Framework for Mitigating Sacred Creative Labor Attrition in Contemporary Urban Assemblies* | [`./papers/paper3-church-talent-retention-research-thesis`](./papers/paper3-church-talent-retention-research-thesis) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper4-scriptural-exegesis-with-ai-thesis`** | *Paper 4: Algorithmic Synthesis Versus Spirit-Led Exegesis: Pneumatological Hermeneutics, Pastoral Labor, and the Limits of Artificial Intelligence in Christian Homiletics* | [`./papers/paper4-scriptural-exegesis-with-ai-thesis`](./papers/paper4-scriptural-exegesis-with-ai-thesis) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper1-african-musician-economic-flight`** | *African Musician Economic Flight: The Political Economy of Church Instrumentalists in Lagos Megachurches* | [`./papers/paper1-african-musician-economic-flight`](./papers/paper1-african-musician-economic-flight) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper2-pulpit-ai-homiletic-protocol`** | *The Pulpit AI Homiletic Protocol: Guidelines for Seminaries and Pulpits* | [`./papers/paper2-pulpit-ai-homiletic-protocol`](./papers/paper2-pulpit-ai-homiletic-protocol) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper3-church-talent-retention-research-thesis`** | *Charismata and Oikonomia in Ecclesial Retention: A Theological and Empirical Investigation into Ministry Talent Attrition and Covenant Stewardship* | [`./papers/paper3-church-talent-retention-research-thesis`](./papers/paper3-church-talent-retention-research-thesis) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper4-scriptural-exegesis-with-ai-thesis`** | *Algorithmic Synthesis Versus Spirit-Led Exegesis: Artificial Intelligence, Pneumatic Hermeneutics, and Pastoral Authority in Contemporary Pentecostal Ministry* | [`./papers/paper4-scriptural-exegesis-with-ai-thesis`](./papers/paper4-scriptural-exegesis-with-ai-thesis) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper5-faith-ethics-affiliate-persuasion`** | *The Ethics of Persuasion and Commission-Driven Promotion in Faith-Based and Non-Profit Ecosystems: A Theological and Moral Inquiry* | [`./papers/paper5-faith-ethics-affiliate-persuasion`](./papers/paper5-faith-ethics-affiliate-persuasion) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper6-church-governance-affiliate-models`** | *Affiliate Models for Faith-Based Digital Creators: An Ecclesiastical Governance Framework for Financial Integrity and Transparency* | [`./papers/paper6-church-governance-affiliate-models`](./papers/paper6-church-governance-affiliate-models) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper7-entrepreneurship-church-hosted-valet-case`** | *Launching a Low-Capital Service Enterprise Inside an Institutional Host: A Design Case of a Church-Hosted Rinseless Valet Model in Lagos* | [`./papers/paper7-entrepreneurship-church-hosted-valet-case`](./papers/paper7-entrepreneurship-church-hosted-valet-case) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper8-faith-work-worship-shift-design`** | *Work Without Forfeiting Worship: Shift Design, Belonging and Wellbeing Among Faith-Community Employees in a Church-Hosted Service Enterprise* | [`./papers/paper8-faith-work-worship-shift-design`](./papers/paper8-faith-work-worship-shift-design) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 
 ---
 
@@ -52,45 +57,31 @@ ministry-research/
 │   │   ├── scripts/                   # Simulation scripts, notebooks, and code
 │   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
 │   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
+│   ├── paper5-faith-ethics-affiliate-persuasion/
+│   │   ├── README.md                  # Paper replication guide and artifact inventory
+│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
+│   ├── paper6-church-governance-affiliate-models/
+│   │   ├── README.md                  # Paper replication guide and artifact inventory
+│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
+│   ├── paper7-entrepreneurship-church-hosted-valet-case/
+│   │   ├── README.md                  # Paper replication guide and artifact inventory
+│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
+│   ├── paper8-faith-work-worship-shift-design/
+│   │   ├── README.md                  # Paper replication guide and artifact inventory
+│   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 ├── .gitignore
 ├── CITATION.cff                       # Collective research suite citation
 └── README.md                          # Executive dashboard and paper index
 ```
-
----
-
-## Zenodo DOI & Archival Releases
-
-Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI** representing the work across its lifecycle, alongside versioned snapshot DOIs (`<slug>-v<version>`) corresponding to specific peer-reviewed revisions. Reviewers and readers can access the frozen archival snapshots and cite specific versions directly via the Zenodo badges in the table above or the `CITATION.cff` file inside each paper directory.
-
----
-
-## Replication & Usage Instructions
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/igefadele/ministry-research.git
-   cd ministry-research
-   ```
-2. **Navigate to the Target Paper Package:**
-   ```bash
-   cd papers/paper1-african-musician-economic-flight
-   ```
-3. **Execute Numerical Models & Reproduce Plots:**
-   Inspect the paper-specific `README.md` for exact dependencies, then execute the replication scripts directly.
-
----
-
-## Citation
-
-```bibtex
-@misc{fadele2026_ministry_suite,
-  title={Ecclesiastical Economics, Homiletics & Creative Labor Suite},
-  author={Fadele, Ige Amos},
-  year={2026},
-  howpublished={\url{https://github.com/igefadele/ministry-research}}
-}
-```
-
----
-*Maintained under Open Science principles for rigorous academic verification and algorithmic reproducibility.*

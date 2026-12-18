@@ -1,64 +1,107 @@
 cff-version: 1.2.0
 message: "If you use assets, simulation routines, or datasets from this repository, please cite the specific paper subfolder or this research suite as below."
-title: "Ecclesiastical Economics, Homiletics & Creative Labor Suite"
+title: "Faith, Work, and Ethics"
 type: software
 authors:
   - family-names: "Fadele"
     given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0008-1730-2124"
-    affiliation: "Independent"
+    affiliation: "Savadub Institute / Independent"
 repository-code: "https://github.com/igefadele/ministry-research"
 url: "https://github.com/igefadele/ministry-research"
 license: "MIT"
-date-released: "2026-11-16"
+date-released: "2026-12-18"
 keywords:
-  - "ministry"
-  - "research monorepo"
-  - "open science"
+  - "practical theology"
+  - "faith and work"
+  - "ecclesial governance"
   - "replication package"
 
 references:
   - type: article
-    title: "Paper 1: African Musician Economic Flight — The Political Economy of Church Instrumentalists in Lagos Megachurches: Labor Precarity, Transit Inflation, and the Covenant Ecosystem Model"
+    title: "African Musician Economic Flight: The Political Economy of Church Instrumentalists in Lagos Megachurches"
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "Independent"
+        affiliation: "Savadub Institute / Independent"
     year: 2026
     url: "https://github.com/igefadele/ministry-research/tree/main/papers/paper1-african-musician-economic-flight"
     scope: "Cite this reference when utilizing assets in the /papers/paper1-african-musician-economic-flight directory."
 
   - type: article
-    title: "Paper 2: Pulpit AI Homiletic Protocol — Guardrails for Seminaries and Pulpits under the Doctrine of Instrumental Subordination"
+    title: "The Pulpit AI Homiletic Protocol: Guidelines for Seminaries and Pulpits"
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "Independent"
+        affiliation: "Savadub Institute / Independent"
     year: 2026
     url: "https://github.com/igefadele/ministry-research/tree/main/papers/paper2-pulpit-ai-homiletic-protocol"
     scope: "Cite this reference when utilizing assets in the /papers/paper2-pulpit-ai-homiletic-protocol directory."
 
   - type: article
-    title: "Paper 3: Charismata and Oikonomia in Ecclesial Retention — A Theological and Empirical Framework for Mitigating Sacred Creative Labor Attrition in Contemporary Urban Assemblies"
+    title: "Charismata and Oikonomia in Ecclesial Retention: A Theological and Empirical Investigation into Ministry Talent Attrition and Covenant Stewardship"
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "Independent"
+        affiliation: "Savadub Institute / Independent"
     year: 2026
     url: "https://github.com/igefadele/ministry-research/tree/main/papers/paper3-church-talent-retention-research-thesis"
     scope: "Cite this reference when utilizing assets in the /papers/paper3-church-talent-retention-research-thesis directory."
 
   - type: article
-    title: "Paper 4: Algorithmic Synthesis Versus Spirit-Led Exegesis — Pneumatological Hermeneutics, Pastoral Labor, and the Limits of Artificial Intelligence in Christian Homiletics"
+    title: "Algorithmic Synthesis Versus Spirit-Led Exegesis: Artificial Intelligence, Pneumatic Hermeneutics, and Pastoral Authority in Contemporary Pentecostal Ministry"
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
         orcid: "https://orcid.org/0009-0008-1730-2124"
-        affiliation: "Independent"
+        affiliation: "Savadub Institute / Independent"
     year: 2026
     url: "https://github.com/igefadele/ministry-research/tree/main/papers/paper4-scriptural-exegesis-with-ai-thesis"
     scope: "Cite this reference when utilizing assets in the /papers/paper4-scriptural-exegesis-with-ai-thesis directory."
 
+  - type: article
+    title: "The Ethics of Persuasion and Commission-Driven Promotion in Faith-Based and Non-Profit Ecosystems: A Theological and Moral Inquiry"
+    authors:
+      - family-names: "Fadele"
+        given-names: "Ige Amos"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
+        affiliation: "Savadub Institute / Independent"
+    year: 2026
+    url: "https://github.com/igefadele/ministry-research/tree/main/papers/paper5-faith-ethics-affiliate-persuasion"
+    scope: "Cite this reference when utilizing assets in the /papers/paper5-faith-ethics-affiliate-persuasion directory."
+
+  - type: article
+    title: "Affiliate Models for Faith-Based Digital Creators: An Ecclesiastical Governance Framework for Financial Integrity and Transparency"
+    authors:
+      - family-names: "Fadele"
+        given-names: "Ige Amos"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
+        affiliation: "Savadub Institute / Independent"
+    year: 2026
+    url: "https://github.com/igefadele/ministry-research/tree/main/papers/paper6-church-governance-affiliate-models"
+    scope: "Cite this reference when utilizing assets in the /papers/paper6-church-governance-affiliate-models directory."
+
+  - type: article
+    title: "Launching a Low-Capital Service Enterprise Inside an Institutional Host: A Design Case of a Church-Hosted Rinseless Valet Model in Lagos"
+    authors:
+      - family-names: "Fadele"
+        given-names: "Ige Amos"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
+        affiliation: "Savadub Institute / Independent"
+    year: 2026
+    url: "https://github.com/igefadele/ministry-research/tree/main/papers/paper7-entrepreneurship-church-hosted-valet-case"
+    scope: "Cite this reference when utilizing assets in the /papers/paper7-entrepreneurship-church-hosted-valet-case directory."
+
+  - type: article
+    title: "Work Without Forfeiting Worship: Shift Design, Belonging and Wellbeing Among Faith-Community Employees in a Church-Hosted Service Enterprise"
+    authors:
+      - family-names: "Fadele"
+        given-names: "Ige Amos"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
+        affiliation: "Savadub Institute / Independent"
+    year: 2026
+    url: "https://github.com/igefadele/ministry-research/tree/main/papers/paper8-faith-work-worship-shift-design"
+    scope: "Cite this reference when utilizing assets in the /papers/paper8-faith-work-worship-shift-design directory."

@@ -1,4 +1,4 @@
-# Paper 3: Charismata and Oikonomia in Ecclesial Retention
+# Charismata and Oikonomia in Ecclesial Retention: A Theological and Empirical Investigation into Ministry Talent Attrition and Covenant Stewardship
 
 ## A Theological and Empirical Framework for Mitigating Sacred Creative Labor Attrition in Contemporary Urban Assemblies
 

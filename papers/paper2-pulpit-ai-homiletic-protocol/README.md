@@ -1,4 +1,4 @@
-# Paper 2: Pulpit AI Homiletic Protocol
+# The Pulpit AI Homiletic Protocol: Guidelines for Seminaries and Pulpits
 
 ## Guardrails for Seminaries and Pulpits under the Doctrine of Instrumental Subordination
 

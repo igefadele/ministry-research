@@ -1,4 +1,4 @@
-# Work Without Forfeiting Worship
+# Work Without Forfeiting Worship: Shift Design, Belonging and Wellbeing Among Faith-Community Employees in a Church-Hosted Service Enterprise
 
 ## Shift Design, Belonging and Wellbeing Among Faith-Community Employees in a Church-Hosted Service Enterprise
 

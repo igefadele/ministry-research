@@ -1,4 +1,4 @@
-# Launching a Low-Capital Service Enterprise Inside an Institutional Host
+# Launching a Low-Capital Service Enterprise Inside an Institutional Host: A Design Case of a Church-Hosted Rinseless Valet Model in Lagos
 
 ## A Design Case of a Church-Hosted Rinseless Valet Model in Lagos
 

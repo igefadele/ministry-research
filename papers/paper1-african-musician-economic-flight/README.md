@@ -1,4 +1,4 @@
-# Paper 1: African Musician Economic Flight
+# African Musician Economic Flight: The Political Economy of Church Instrumentalists in Lagos Megachurches
 
 ## The Political Economy of Church Instrumentalists in Lagos Megachurches: Labor Precarity, Transit Inflation, and the Covenant Ecosystem Model
 

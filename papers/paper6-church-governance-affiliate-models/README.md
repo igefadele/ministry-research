@@ -1,4 +1,4 @@
-# Affiliate Models for Faith-Based Digital Creators
+# Affiliate Models for Faith-Based Digital Creators: An Ecclesiastical Governance Framework for Financial Integrity and Transparency
 
 ## An Ecclesiastical Governance Framework for Financial Integrity and Transparency
 

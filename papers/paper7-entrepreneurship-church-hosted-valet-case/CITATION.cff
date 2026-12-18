@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Launching a Low-Capital Service Enterprise Inside an Institutional Host: A Design Case of a Church-Hosted Rinseless Valet Model in Lagos"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige Amos"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
+    affiliation: "Savadub Institute / Independent"
+repository-code: "https://github.com/igefadele/ministry-research/tree/main/papers/paper7-entrepreneurship-church-hosted-valet-case"
+url: "https://github.com/igefadele/ministry-research"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "ministry"
+  - "entrepreneurship-church-hosted-valet-case"
+
+preferred-citation:
+  type: article
+  title: "Launching a Low-Capital Service Enterprise Inside an Institutional Host: A Design Case of a Church-Hosted Rinseless Valet Model in Lagos"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige Amos"
+      orcid: "https://orcid.org/0009-0008-1730-2124"
+      affiliation: "Savadub Institute / Independent"
+  year: 2026
